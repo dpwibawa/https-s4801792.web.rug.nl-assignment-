@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diandra's Website</title>
+    <link rel="stylesheet" type="text/css" href="body.css">
+</head>
+
+<body>
+<div id="container">
+<!-- NAVIGATION MENU -->
+<div id="navigation">
+    <a href="index.html">Home</a> 
+    <a href="aboutme.html">About Me</a> 
+    <a href="hobbies.html">My Hobbies</a> 
+    <a href="mystudies.html">My Studies</a> 
+    <a href="myprogress.html">My Progress</a>
+    <a href="sweet-banana-pancakes.html">Sweet Banana Pancakes Recipe</a>
+    <a href="styleguide.css">Style Guide</a>
+</div>
+
+<!-- MAIN CONTENT -->
+
+<h1>This is the style guide for my website:</h1>
+<h2>

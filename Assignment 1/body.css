@@ -1,0 +1,75 @@
+ /* === GENERAL STYLE === */
+body {
+    font-family: Lucida Grande, sans-serif;
+    background-color: #4682B4;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+/* === LAYOUT === */
+#container {
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    background-color: #82CAFF;
+    padding: 20px;
+    border-width: 15px;
+    border-style: double;
+    border-color: orange;
+    text-align: left;
+}
+
+
+#navigation {
+    width: 900px;
+    margin: 10px auto 0 auto;
+    background-color: #B5E2FF;
+    padding: 20px;
+    border-width: 5px;
+    border-style: double;
+    border-color: orange;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#navigation a {
+    text-decoration: underline orange;
+    margin: 0 17px;
+    font-weight: bold;
+    color: #EF7215;
+}
+
+
+
+/* === TYPOGRAPHY === */
+h1 {
+    color: #EF7215; 
+    font-size: 45px
+    font-weight: lighter;
+}
+h2 {
+    color: #BE5103;
+    font-size: 25px;
+    font-weight: lighter;
+}
+h3 {
+    color: #BE5103;
+    font-size: 15px;
+    font-weight: lighter;
+}
+
+p, ul {
+    line-height: 1.5;
+}
+
+ul {
+    list-style-type: decimal;
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: left; 
+}
+
+
+

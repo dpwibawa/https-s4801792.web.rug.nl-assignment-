@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diandra's Website</title>
+    <link rel="stylesheet" type="text/css" href="body.css">
+</head>
+
+<body>
+<div id="container">
+<!-- NAVIGATION MENU -->
+<div id="navigation">
+    <a href="index.html">Home</a> 
+    <a href="aboutme.html">About Me</a> 
+    <a href="hobbies.html">My Hobbies</a> 
+    <a href="mystudies.html">My Studies</a> 
+    <a href="myprogress.html">My Progress</a>
+    <a href="sweet-banana-pancakes.html">Sweet Banana Pancakes Recipe</a>
+    <a href="styleguide.html">Style Guide</a>
+</div>
+
+<!-- MAIN CONTENT -->
+
+<h1>This is the style guide for my website:</h1>
+<h3>The site uses the Lucida Grande font with a sans-serif fallback for all text.</h3>  
+<h3>Font sizes: `h1` is 45px, `h2` is 25px, `h3` is 15px, and navigation links inherit the body font but are bold for emphasis.</h3>  
+<h3>Websafe, sans-serif implementation example: `body { font-family: Lucida Grande, sans-serif; }` so that if Lucida Grande is unavailable, the browser shows a generic sans-serif font. </h3>
+<h2>Color scheme:</h2>  
+<h3>Page background: `#4682B4` (blue)</h3>  
+<h3>Main container background: `#82CAFF` (light blue)</h3>  
+<h3>Navigation background: `#B5E2FF` (very light blue)</h3>  
+<h3>Main accent/border and key text color: `orange` / `#EF7215`</h3>  
+<h3>Secondary heading color: `#BE5103`</h3>  
+<h2>To add a new page:</h2>  
+<h3>Copy an existing HTML page as a template, keep the same `head` and `div id="container"` structure, and link `body.css` in the `head` so the new page uses the same style.</h3> <h3>Add a new `a href="newpage.html"New Page</a>` link inside the `#navigation` div on <b>every</b> page so the navigation stays identical.</h3>  
+<h2>To add an image:</h2> 
+<h3>Images are cropped and resized in GIMP before being added to the site, so their dimensions are already appropriate for the 1000px-wide container.</h3>
+<h3>After editing in GIMP, the optimized image file is saved into the project folder and inserted with an 'img' tag that includes a descriptive alt attribute (for accessibility and SEO) and optional CSS for borders or styling.</h3>
+<h2>Here's an example of the main homepage as a reference:</h2>
+<a href="index.html">
+<img src="home.jpg" alt="Home page">
+</div>
